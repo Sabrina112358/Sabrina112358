@@ -1,63 +1,53 @@
-# Olá! Bem-vindo(a) ao meu repositório! 😊
+# Olá, eu sou a Sabrina 👋
 
-<br>
+**Data Scientist Consultant na BNP Paribas Cardif** · São Paulo
 
-## Minha experiência:
+Cientista de dados especializada em CRM Analytics no setor de seguros. Construo modelos preditivos, segmentações e sistemas de recomendação para decidir **quem abordar, por qual canal e com qual oferta**.
 
-🌐 Tenho experiência em trabalhar com Python, SQL, PySpark e suas bibliotecas para Ciência de Dados e Machine Learning<br>
-🎲 Trabalhei como Analista de Dados na equipe de Redação de uma escola e hoje sou Cientista de Dados na Bradesco Seguros. <br>
-📚 Sou licenciada em matemática pela UNESP e mestre em computação apkicada pelo Instituto de Pesquisas Espaciais <br>
-📧 Quer entrar em contato comigo? Envie um e-mail para marques.sabrina1998@gmail.com <br>
-<br>
+## 🎯 Projetos de Ciência de Dados e CRM
 
-<br>
+### Segmentação de clientes
 
-## Sobre mim:
+- **Problema:** direcionar a comunicação para quem tem mais chance de se engajar.
+- **Solução:** clusterização combinada com regras de negócio e, em seguida, um modelo de árvore para explicar os segmentos e classificar novos clientes.
+- **Resultado:** em teste de envio de e-mail, o segmento mais engajado leu o dobro em relação aos demais segmentos de engajamento.
 
-Olá! Meu nome é Sabrina, tenho 25 anos e sou estudante mestre em Computação Aplicada pelo INPE e hoje sou cientista de dados na Bradesco Seguros dentro da área de Customer Relationship Management. Já estou no mercado de dados há 2 anos.<br>
+### Outros modelos
 
-### 📚 Hard Skills:
+| Pergunta de negócio | Solução | Objetivo |
+|---|---|---|
+| Quem tem mais chance de comprar? | Modelos de prospecção | Priorizar a abordagem |
+| Por onde falar com cada cliente? | Modelo de melhor canal de contato | Aumentar o engajamento |
+| O que ofertar, e por qual valor? | Modelo de oferta adequada | Equilibrar conversão e satisfação |
 
-- Python (scikit-learn, pandas, numpy, matplotlib, seaborn, plotly, GDAL)
-- SQL
-- Machine Learning (Modelos supervisionados e não supervisionados)
-- Estatística descritiva e inferencial aplicada à análise de dados
-- Excel e PowerBI
-- Git & Version Control
+Também atuei na otimização de esteiras de campanha, na gestão de projetos e demandas e na mentoria de analistas.
 
-### 💡 Soft Skills:
+<sub>Projetos corporativos, descritos sem dados ou código proprietários.</sub>
 
-- Comunicativa
-- Trabalho em equipe
-- Proatividade
-- Senso de liderança
-- Aprendo rápido
-- Autodidata
-<br>
+## 🛠 Stack
 
-<br>
+- **Linguagens:** Python, SQL, SAS, PySpark
+- **Plataformas e visualização:** Databricks, Power BI
+- **Bibliotecas:** scikit-learn, pandas, NumPy, Plotly, Matplotlib, Seaborn
 
-## 🗂 Projetos em que atuei:
+## 🔬 Pesquisa
 
-- **Segmentação de Clientes para Campanhas Direcionadas:**
-  - Desenvolvi estratégias para segmentar clientes, permitindo a realização de campanhas de marketing mais eficazes, direcionadas aos clientes mais fidelizados da empresa.
+**[GeoMapHarmonizer](https://pypi.org/project/geo-map-harmonizer)**: pacote Python criado no mestrado (INPE) para harmonizar legendas de mapas de uso e cobertura da terra, com até 81% de concordância em estudos de caso em biomas brasileiros.
 
-- **Modelo de Melhor Canal de Comunicação com o Cliente:**
-  - Criei um modelo para identificar o canal de comunicação mais eficiente para interagir com os clientes, otimizando a comunicação e aumentando o engajamento.
+## 💼 Trajetória
 
-- **Modelo de Oferta Adequada de Produtos:**
-  - Desenvolvi um modelo para determinar o valor mais adequado de oferta de produtos, visando maximizar as taxas de conversão e a satisfação do cliente.
+- **BNP Paribas Cardif** · Data Scientist Consultant (desde nov/2026)
+- **Bradesco Seguros** · de Trainee a Cientista de Dados Sênior (2022–2026)
+- **Poliedro Educação** · Analista de Dados Júnior (2022)
 
-- **Dashboard de Acompanhamento da Equipe de Redação:**
-  - Concebi e implementei um dashboard abrangente para monitorar o desempenho da equipe de redação. Este dashboard proporciona uma visão detalhada do progresso dos corretores, incluindo redações corrigidas, a corrigir, temas abordados, notas, entre outros. Além disso, oferece relatórios completos de desempenho para os alunos, permitindo uma análise abrangente do seu progresso.
+## 🎓 Formação
 
-<br>
+Mestrado em Computação Aplicada (INPE) · Licenciatura em Matemática (UNESP), com intercâmbio na Universidade do Minho
 
-<br>
+## 🌎 Idiomas
 
-Quanto aos idiomas, sou fluente em português, possuo inglês intermediário e espanhol básico.
+Português (nativo) · Inglês (fluente, EF SET C2) · Espanhol (básico)
 
-No GitHub, publico projetos pessoais relacionados à ciência de dados e Machine Learning.
-<br>
+## 📫 Contato
 
-Fique à vontade para explorar meus projetos e entrar em contato comigo. Estou animada para compartilhar meu conhecimento e colaborar em projetos interessantes.
+[LinkedIn](https://www.linkedin.com/in/sabrina-marques-inpe/)
